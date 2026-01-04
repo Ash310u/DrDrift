@@ -4,6 +4,8 @@ A comprehensive documentation of all fonts, animation styles, and motion techniq
 
 ---
 
+## Hosted test URL
+https://dr-drift-test.vercel.app/
 ## Table of Contents
 
 1. [Typography System](#typography-system)
